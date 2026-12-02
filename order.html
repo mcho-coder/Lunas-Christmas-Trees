@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Order Now - Luna's Chritsmas Trees</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <h1>Luna's Christmas Trees</h1>
+        <a href="index.html">Home</a>
+        <a href="trees.html">Our Trees</a>
+        <a href="order.html">Order Now</a>
+    
+        <h2> Order Your Christmas Trees</h2>
+        <p> Fill out the form below to select your perfect Christmas Tree.</p>
+
+        <form>
+            <h2>Christmas Tree Prices</h2>
+            <table border=" 1">
+            <tr>
+                <th> Fraser Fir</th>
+                <th>Douglas Fir</th>
+                <th> Noble Fir</th>
+            </tr>
+
+    
+            <tr>
+                <td>5-6 ft</td>
+                <td>6-7 ft</td>
+                <td>7-8 ft</td>
+            </tr>
+
+            <tr>
+                <td> $65</td>
+                <td>$85</td>
+                <td>$105</td>
+            </tr>
+        </table>
+        <br><br>
+
+
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="fname">
+            <br><br>
+
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lname">
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="text" id="email" name="email">
+            <br><br>
+
+
+            <label for="tree"> Select Your Christmas Tree:</label><br>
+            <select id="tree" name="tree">
+                <option value=" 65"> Fraser Fir - $65</option>
+                <option value="85"> Douglas Fir - $85</option>
+                <option value="105"> Noble Fir - $105</option>
+            </select>
+            <br><br>
+
+            
+            <label for="quantity">Quantity:</label><br>
+            <input type="text" id="quantity" name="quantity">
+            <br><br>
+
+            <button type="button" onclick="calculate()">Calculate Total</button>
+            <p id="result"></p>
+
+            <button type="submit">Confirm Order</button>
+
+            <button type="reset">Reset</button>
+
+        
+        </form>
+        <script src="script.js"></script>
+    </body>
+</html>
